@@ -1,0 +1,5 @@
+# Build outputs
+schooldex_starter/dist/
+
+# Vite dependency cache
+schooldex_starter/node_modules/.vite/

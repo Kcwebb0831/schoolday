@@ -1,0 +1,9 @@
+{
+  "name": "schoolday",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix schooldex_starter run dev",
+    "build": "npm --prefix schooldex_starter run build",
+    "serve": "npm --prefix schooldex_starter run serve"
+  }
+}
