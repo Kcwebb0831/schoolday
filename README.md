@@ -1,4 +1,4 @@
-# Schoolday
+# schoolday
 
 This repository contains the Schooldex React + Vite website in `schooldex_starter`.
 
